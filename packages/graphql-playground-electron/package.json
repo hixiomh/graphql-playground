@@ -183,7 +183,7 @@
     "webpack": "4.44.1",
     "webpack-bundle-analyzer": "3.3.2",
     "webpack-cli": "^3.3.12",
-    "webpack-dev-server": "3.11.0",
+    "webpack-dev-server": "5.2.1",
     "webpack-uglify-parallel": "0.1.4"
   },
   "resolutions": {
